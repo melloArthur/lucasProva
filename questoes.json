@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "topico": "Introdução e pluralismo jurídico",
+    "dificuldade": "médio",
+    "enunciado": "Em um caso sucessório com elementos internacionais, a juíza brasileira percebe que a regra brasileira de conexão aponta para a lei do último domicílio do falecido, situado fora do Brasil. Segundo a ideia central das aulas, qual conclusão é mais adequada?",
+    "alternativas": {
+      "A": "A jurisdição brasileira torna automática a aplicação do direito material brasileiro.",
+      "B": "A lei estrangeira só pode ser aplicada se as partes tiverem escolhido expressamente esse direito.",
+      "C": "A juíza brasileira pode ter de aplicar direito estrangeiro, porque a regra de conexão do foro assim determinou.",
+      "D": "A existência de bens no Brasil impede a incidência de qualquer regra de conexão estrangeira.",
+      "E": "O conflito de leis no espaço desaparece quando o processo tramita perante autoridade nacional."
+    },
+    "correta": "C",
+    "justificativa": "As anotações destacam que nem tudo julgado por juiz brasileiro será decidido pelo direito brasileiro. O ponto de partida é a regra de conexão do foro, que pode apontar para lei estrangeira."
+  },
+  {
+    "id": 2,
+    "topico": "Introdução e pluralismo jurídico",
+    "dificuldade": "médio",
+    "enunciado": "A Convenção de Viena sobre Compra e Venda Internacional de Mercadorias foi usada nas anotações como exemplo de qual forma de lidar com o pluralismo jurídico?",
+    "alternativas": {
+      "A": "Acomodação de ordenamentos por regra unilateral doméstica.",
+      "B": "Eliminação parcial do pluralismo por meio de direito uniforme.",
+      "C": "Vedação do direito estrangeiro por ordem pública internacional.",
+      "D": "Bilateralização de norma de direito público.",
+      "E": "Aplicação da lei do foro por ausência de conexão internacional."
+    },
+    "correta": "B",
+    "justificativa": "O direito uniforme substitui soluções nacionais divergentes por uma disciplina comum, normalmente por tratado. A CISG foi o exemplo mencionado nas anotações."
+  },
+  {
+    "id": 3,
+    "topico": "Regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Uma regra afirma que a capacidade de uma pessoa é regida pela lei de seu domicílio. Nessa estrutura, 'capacidade' e 'domicílio' correspondem, respectivamente, a:",
+    "alternativas": {
+      "A": "elemento de conexão e objeto de conexão.",
+      "B": "direito material e direito uniforme.",
+      "C": "objeto de conexão e elemento de conexão.",
+      "D": "regra unilateral e regra bilateral.",
+      "E": "referencial jurisdicional e remissão de segundo grau."
+    },
+    "correta": "C",
+    "justificativa": "O objeto de conexão é a categoria jurídica tratada pela regra; o elemento de conexão é o fator que liga a questão a determinado ordenamento."
+  },
+  {
+    "id": 4,
+    "topico": "Regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Por que as regras de conexão foram descritas como normas indiretas?",
+    "alternativas": {
+      "A": "Porque resolvem o mérito por presunção, sem exame do direito material.",
+      "B": "Porque indicam onde a solução deve ser buscada, sem resolver diretamente o problema jurídico.",
+      "C": "Porque só podem aparecer em tratados internacionais de direito uniforme.",
+      "D": "Porque dependem de homologação pelo STJ para produzir efeitos.",
+      "E": "Porque disciplinam apenas questões processuais internas."
+    },
+    "correta": "B",
+    "justificativa": "A regra de conexão não entrega a solução material. Ela aponta o ordenamento jurídico no qual a resposta deve ser encontrada."
+  },
+  {
+    "id": 5,
+    "topico": "Regras de conexão",
+    "dificuldade": "difícil",
+    "enunciado": "A diferença entre conflito de primeiro grau e conflito de segundo grau fica bem representada por qual alternativa?",
+    "alternativas": {
+      "A": "No primeiro, os direitos materiais divergem; no segundo, divergem as regras de conexão usadas para encontrar o direito aplicável.",
+      "B": "No primeiro, há direito estrangeiro; no segundo, apenas direito interno brasileiro.",
+      "C": "No primeiro, aplica-se ordem pública; no segundo, aplica-se fraude à lei.",
+      "D": "No primeiro, a regra é bilateral; no segundo, a regra é cumulativa.",
+      "E": "No primeiro, decide-se a jurisdição; no segundo, decide-se a competência interna."
+    },
+    "correta": "A",
+    "justificativa": "As anotações usam a capacidade testamentária para mostrar que os países podem divergir tanto no direito material quanto na regra de conexão adotada."
+  },
+  {
+    "id": 6,
+    "topico": "Classificação das regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "A regra bilateral se distingue da unilateral porque:",
+    "alternativas": {
+      "A": "a bilateral se limita a confirmar a aplicação do direito público nacional.",
+      "B": "a unilateral é a única que pode apontar para direito estrangeiro.",
+      "C": "a bilateral indica o direito aplicável, que pode ser nacional ou estrangeiro.",
+      "D": "a unilateral contém mais de um elemento de conexão cumulativo.",
+      "E": "a bilateral depende de analogia para ser aplicada em casos privados."
+    },
+    "correta": "C",
+    "justificativa": "A regra bilateral responde qual direito é aplicável, sem se limitar previamente ao direito do próprio intérprete."
+  },
+  {
+    "id": 7,
+    "topico": "Classificação das regras de conexão",
+    "dificuldade": "difícil",
+    "enunciado": "Ao bilateralizar uma regra unilateral, a doutrina realiza principalmente qual operação?",
+    "alternativas": {
+      "A": "Revoga a regra unilateral e cria uma regra material de direito estrangeiro.",
+      "B": "Converte a regra em tratado internacional uniforme.",
+      "C": "Estende analogicamente o alcance da regra para além de seu sentido original.",
+      "D": "Impede que o direito estrangeiro seja provado pelas partes.",
+      "E": "Transforma a regra de conexão em cláusula de ordem pública."
+    },
+    "correta": "C",
+    "justificativa": "A bilateralização foi definida como extensão analógica da regra unilateral, com cautela especial em normas ligadas ao direito público."
+  },
+  {
+    "id": 8,
+    "topico": "Classificação das regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Uma regra determina que o intérprete tente primeiro o elemento A e, apenas na falta deste, use o elemento B. Segundo a classificação das anotações, trata-se de regra:",
+    "alternativas": {
+      "A": "alternativa.",
+      "B": "escalonada.",
+      "C": "cumulativa.",
+      "D": "unilateral de direito público.",
+      "E": "fixa por elemento imóvel."
+    },
+    "correta": "B",
+    "justificativa": "Nas regras escalonadas há uma ordem legal de preferência: aplica-se primeiro um elemento e depois outro, se necessário."
+  },
+  {
+    "id": 9,
+    "topico": "Qualificação",
+    "dificuldade": "médio",
+    "enunciado": "No contexto das aulas, qualificar significa principalmente:",
+    "alternativas": {
+      "A": "escolher livremente o direito material que pareça mais justo ao caso concreto.",
+      "B": "interpretar a regra de conexão para enquadrar o problema em uma categoria jurídica adequada.",
+      "C": "recusar a aplicação de lei estrangeira diferente da brasileira.",
+      "D": "provar a vigência do direito estrangeiro por dois pareceres.",
+      "E": "homologar sentença estrangeira perante o STJ."
+    },
+    "correta": "B",
+    "justificativa": "A qualificação delimita o objeto de conexão e permite identificar qual regra de conexão será usada para apontar o direito aplicável."
+  },
+  {
+    "id": 10,
+    "topico": "Qualificação",
+    "dificuldade": "difícil",
+    "enunciado": "A principal crítica à qualificação pela lex causae, conforme as anotações, é que ela:",
+    "alternativas": {
+      "A": "impede que o juiz use conceitos do direito comparado.",
+      "B": "depende de tratado internacional que o Brasil não ratificou.",
+      "C": "pressupõe conhecer a lei aplicável antes de qualificar o caso, criando raciocínio circular.",
+      "D": "equivale à aplicação imediata da ordem pública internacional.",
+      "E": "confunde direito estrangeiro com fato a ser provado por testemunhas."
+    },
+    "correta": "C",
+    "justificativa": "A lex causae exigiria usar a lei do mérito para qualificar, mas essa lei só é descoberta após a própria qualificação."
+  },
+  {
+    "id": 11,
+    "topico": "Qualificação",
+    "dificuldade": "difícil",
+    "enunciado": "No exemplo do casamento por procuração celebrado no Brasil por nubente domiciliado na Alemanha, por que a qualificação é decisiva?",
+    "alternativas": {
+      "A": "Porque define se a questão será tratada como formalidade da celebração ou como capacidade/direito de família, com leis potencialmente distintas.",
+      "B": "Porque permite ignorar o domicílio do nubente sempre que o casamento ocorrer no Brasil.",
+      "C": "Porque transforma automaticamente a regra brasileira em norma de direito uniforme.",
+      "D": "Porque elimina a necessidade de verificar a validade da procuração.",
+      "E": "Porque o art. 16 da LINDB determina a aplicação integral do direito alemão."
+    },
+    "correta": "A",
+    "justificativa": "Dependendo da categoria escolhida, incide a lei brasileira das formalidades ou a lei do domicílio do nubente, que pode ser a alemã."
+  },
+  {
+    "id": 12,
+    "topico": "Qualificação",
+    "dificuldade": "difícil",
+    "enunciado": "No exemplo da venda de ascendente a descendente, as anotações encaminham a qualificação para sucessões porque:",
+    "alternativas": {
+      "A": "todo contrato de compra e venda internacional é regido pela lei do último domicílio do vendedor.",
+      "B": "a exigência de consentimento é vista como mecanismo de proteção da legítima, evitando doação disfarçada.",
+      "C": "o art. 8º da LINDB é inaplicável a imóveis situados no Brasil.",
+      "D": "a lex fori brasileira rejeita qualquer aplicação do direito alemão.",
+      "E": "a presença de descendente discordante transforma o caso em questão processual."
+    },
+    "correta": "B",
+    "justificativa": "A função do instituto é proteger a sucessão futura; por isso, a qualificação apontada nas anotações é sucessória."
+  },
+  {
+    "id": 13,
+    "topico": "Reenvio",
+    "dificuldade": "médio",
+    "enunciado": "O reenvio pressupõe qual situação?",
+    "alternativas": {
+      "A": "A lei estrangeira indicada contém apenas normas materiais, sem regras de conexão.",
+      "B": "A regra de conexão do foro aponta para direito estrangeiro, e as regras de conexão estrangeiras remetem a outro direito.",
+      "C": "A parte escolhe contratualmente o direito aplicável e o juiz rejeita a escolha por ordem pública interna.",
+      "D": "A sentença estrangeira precisa ser homologada antes de produzir efeitos.",
+      "E": "O direito estrangeiro é tratado como simples fato, sem valor normativo."
+    },
+    "correta": "B",
+    "justificativa": "O reenvio envolve as regras de conexão do direito estrangeiro, que podem devolver o caso ao foro ou transmiti-lo a terceiro país."
+  },
+  {
+    "id": 14,
+    "topico": "Reenvio",
+    "dificuldade": "médio",
+    "enunciado": "Segundo o art. 16 da LINDB, tal como trabalhado nas anotações, o direito brasileiro:",
+    "alternativas": {
+      "A": "admite apenas o reenvio de primeiro grau.",
+      "B": "admite o reenvio quando ele facilitar a vida do intérprete.",
+      "C": "veda o reenvio, desconsiderando remissões feitas pela lei estrangeira a outra lei.",
+      "D": "obriga a aplicação das regras de conexão estrangeiras em matéria sucessória.",
+      "E": "permite reenvio apenas se houver harmonia internacional de soluções."
+    },
+    "correta": "C",
+    "justificativa": "As anotações afirmam que o DIPriv brasileiro não admite reenvio em qualquer grau, por força do art. 16 da LINDB."
+  },
+  {
+    "id": 15,
+    "topico": "Reenvio",
+    "dificuldade": "difícil",
+    "enunciado": "No caso Forgo, a corte francesa resolveu a sucessão pelo direito francês porque:",
+    "alternativas": {
+      "A": "a França recusou aplicar qualquer regra ligada à Baviera.",
+      "B": "a regra francesa apontou para a Baviera e, ao examinar o direito bávaro inteiro, encontrou-se remissão de volta à França.",
+      "C": "o direito bávaro não continha normas sucessórias materiais.",
+      "D": "a ordem pública francesa exigia que toda fortuna situada na França ficasse com o Estado.",
+      "E": "as partes haviam escolhido contratualmente o direito francês."
+    },
+    "correta": "B",
+    "justificativa": "O caso é clássico porque a corte aceitou aplicar o direito estrangeiro inteiro, inclusive a regra de conexão bávara que devolvia a matéria à França."
+  },
+  {
+    "id": 16,
+    "topico": "Fraude à lei",
+    "dificuldade": "médio",
+    "enunciado": "Para que haja fraude à lei no DIPriv, as anotações exigem a presença cumulativa de quais elementos?",
+    "alternativas": {
+      "A": "jurisdição brasileira, sentença estrangeira e homologação.",
+      "B": "elemento objetivo, elemento subjetivo e elemento jurídico.",
+      "C": "domicílio, nacionalidade e lugar da celebração.",
+      "D": "ordem pública interna, ordem pública internacional e bons costumes.",
+      "E": "lex fori, lex causae e qualificação autônoma."
+    },
+    "correta": "B",
+    "justificativa": "Fraude à lei exige alteração relevante do ponto de conexão, intenção de fraudar e afastamento de norma cogente originalmente aplicável."
+  },
+  {
+    "id": 17,
+    "topico": "Fraude à lei",
+    "dificuldade": "difícil",
+    "enunciado": "No caso Caron, a criação de pessoa jurídica para transformar imóvel em cotas sociais foi relevante porque:",
+    "alternativas": {
+      "A": "alterou o suporte fático considerado pela regra de conexão sucessória, tentando deslocar a lei aplicável.",
+      "B": "comprovou que imóveis situados na França são regidos pela lei do domicílio do proprietário.",
+      "C": "tornou a legítima francesa compatível com o direito americano.",
+      "D": "substituiu uma questão sucessória por uma questão penal de extraterritorialidade.",
+      "E": "permitiu que o tribunal francês reconhecesse automaticamente a autonomia da vontade."
+    },
+    "correta": "A",
+    "justificativa": "A operação visava converter bem imóvel em bem móvel para escapar da regra de conexão que levaria à lei francesa protetiva da legítima."
+  },
+  {
+    "id": 18,
+    "topico": "Fraude à lei",
+    "dificuldade": "médio",
+    "enunciado": "Qual é a consequência típica da fraude à lei no DIPriv, segundo as anotações?",
+    "alternativas": {
+      "A": "Anular o direito estrangeiro como sistema jurídico inválido.",
+      "B": "Desconsiderar a alteração fraudulenta e aplicar o direito que incidiria sem a manipulação.",
+      "C": "Remeter o caso ao Poder Executivo para reconhecimento diplomático.",
+      "D": "Aplicar automaticamente a pena prevista no Código Penal brasileiro.",
+      "E": "Converter a regra de conexão em regra material doméstica."
+    },
+    "correta": "B",
+    "justificativa": "O juiz atua como se o elemento material fraudulento não tivesse ocorrido, neutralizando o desvio da regra de conexão."
+  },
+  {
+    "id": 19,
+    "topico": "Fraude à lei",
+    "dificuldade": "difícil",
+    "enunciado": "No exemplo do contrato assinado em Paris para aproveitar regra francesa sobre prescrição, por que a autonomia da vontade pode afastar a fraude?",
+    "alternativas": {
+      "A": "Porque a autonomia da vontade elimina a necessidade de qualquer norma cogente estrangeira.",
+      "B": "Porque, se o sistema de DIPriv autoriza a escolha da lei aplicável, falta o elemento jurídico da fraude.",
+      "C": "Porque contratos internacionais são necessariamente regidos pela lei brasileira.",
+      "D": "Porque o art. 192 do Código Civil brasileiro continua regendo o contrato no exterior.",
+      "E": "Porque a assinatura fora do Brasil impede a atuação do Judiciário brasileiro."
+    },
+    "correta": "B",
+    "justificativa": "Quando o próprio sistema permite a escolha do direito aplicável, o afastamento de norma interna não é fraude; passa-se a respeitar as normas cogentes do direito escolhido."
+  },
+  {
+    "id": 20,
+    "topico": "Questão prévia",
+    "dificuldade": "médio",
+    "enunciado": "A questão prévia é melhor definida como aquela que:",
+    "alternativas": {
+      "A": "é sempre mais importante do que a questão principal.",
+      "B": "surge em decorrência da questão principal e precisa ser resolvida para decidir o mérito.",
+      "C": "só aparece em processos de homologação de sentença estrangeira.",
+      "D": "substitui a regra de conexão por uma regra material brasileira.",
+      "E": "depende da existência de fraude à lei para ser analisada."
+    },
+    "correta": "B",
+    "justificativa": "A questão prévia é relativa e instrumental: resolve-se para que a questão principal possa ser decidida."
+  },
+  {
+    "id": 21,
+    "topico": "Questão prévia",
+    "dificuldade": "difícil",
+    "enunciado": "Na teoria da conexão independente, a questão prévia deve ser resolvida:",
+    "alternativas": {
+      "A": "pela lei material que rege a questão principal, sem nova análise de conflito.",
+      "B": "pelas regras de conexão do país cuja lei rege a questão principal.",
+      "C": "pelas regras de conexão do foro, de modo autônomo em relação à questão principal.",
+      "D": "pela lei escolhida unilateralmente pela parte autora.",
+      "E": "pela ordem pública internacional, mesmo sem resultado concreto chocante."
+    },
+    "correta": "C",
+    "justificativa": "A teoria independente usa as regras de conexão do foro para a questão prévia, sem absorção necessária pela lei da questão principal."
+  },
+  {
+    "id": 22,
+    "topico": "Questão prévia",
+    "dificuldade": "difícil",
+    "enunciado": "O art. 8º da Convenção Interamericana sobre Normas Gerais de DIPriv foi apresentado como relevante porque afirma que as questões prévias:",
+    "alternativas": {
+      "A": "devem ser resolvidas necessariamente pela lei da questão principal.",
+      "B": "não devem necessariamente ser resolvidas pela lei que regula a questão principal.",
+      "C": "são sempre submetidas à lei do lugar da celebração do ato.",
+      "D": "devem ser ignoradas quando houver direito estrangeiro aplicável.",
+      "E": "só podem ser analisadas se houver tratado bilateral específico."
+    },
+    "correta": "B",
+    "justificativa": "A redação abre espaço argumentativo e foi destacada nas anotações como norma internacional importante sobre questão prévia."
+  },
+  {
+    "id": 23,
+    "topico": "Conflito móvel",
+    "dificuldade": "médio",
+    "enunciado": "O conflito móvel ocorre quando:",
+    "alternativas": {
+      "A": "o elemento de conexão abstrato deixa de existir no sistema jurídico.",
+      "B": "a concretização espacial do elemento de conexão muda ao longo do tempo, submetendo a relação a leis potencialmente diferentes.",
+      "C": "a regra de conexão é unilateral e de direito público.",
+      "D": "a lei estrangeira é recusada por violar a ordem pública internacional.",
+      "E": "o juiz aceita remissão feita pela regra de conexão estrangeira."
+    },
+    "correta": "B",
+    "justificativa": "As anotações corrigem a simplificação: o elemento de conexão permanece o mesmo; o que muda é o suporte fático, como o domicílio ou a localização do bem móvel."
+  },
+  {
+    "id": 24,
+    "topico": "Conflito móvel",
+    "dificuldade": "médio",
+    "enunciado": "Qual alternativa apresenta uma regra fixa por elemento instantâneo, conforme os exemplos das anotações?",
+    "alternativas": {
+      "A": "Capacidade regida pelo domicílio atual da pessoa.",
+      "B": "Bens móveis regidos pelo lugar em que estiverem situados.",
+      "C": "Obrigações regidas pelo país em que se constituíram.",
+      "D": "Direitos de família regidos pelo domicílio mutável.",
+      "E": "Alimentos regidos pela residência habitual atual do credor."
+    },
+    "correta": "C",
+    "justificativa": "O lugar de constituição da obrigação é instantâneo: o ato nasce em um momento jurídico específico, ainda que seus efeitos durem no tempo."
+  },
+  {
+    "id": 25,
+    "topico": "Conflito móvel",
+    "dificuldade": "difícil",
+    "enunciado": "Uma pessoa adquiriu capacidade para testar segundo a lei de seu antigo domicílio e depois mudou-se para país que exige idade superior. A solução da ultratividade tende a:",
+    "alternativas": {
+      "A": "preservar a capacidade já adquirida, aplicando a lei anterior para esse status.",
+      "B": "aplicar retroativamente a lei nova desde o nascimento da pessoa.",
+      "C": "dividir a capacidade entre os dois países em partes iguais.",
+      "D": "recusar qualquer lei estrangeira por ordem pública interna.",
+      "E": "aplicar a lei do local em que o testamento será guardado."
+    },
+    "correta": "A",
+    "justificativa": "A ultratividade preserva direitos adquiridos e expectativas legítimas; nas anotações, aparece especialmente na capacidade civil já alcançada."
+  },
+  {
+    "id": 26,
+    "topico": "Conflito móvel",
+    "dificuldade": "difícil",
+    "enunciado": "O Protocolo da Haia de 2007 sobre obrigações alimentares foi usado como exemplo de qual solução para conflito móvel?",
+    "alternativas": {
+      "A": "Reenvio de segundo grau.",
+      "B": "Fraude à lei por alteração de residência.",
+      "C": "Fracionamento temporal entre lei antiga e lei nova.",
+      "D": "Qualificação pela lex causae.",
+      "E": "Ordem pública internacional abstrata."
+    },
+    "correta": "C",
+    "justificativa": "Em caso de mudança da residência habitual do credor, a lei da nova residência passa a valer a partir da mudança, preservando o regime anterior para fatos pretéritos."
+  },
+  {
+    "id": 27,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "médio",
+    "enunciado": "Segundo as anotações, quando a regra de conexão brasileira aponta para o direito estrangeiro, este deve ser tratado no processo brasileiro como:",
+    "alternativas": {
+      "A": "mera alegação política, sem natureza normativa.",
+      "B": "norma jurídica propriamente dita, embora seu teor e vigência possam demandar prova.",
+      "C": "fato notório que dispensa contraditório.",
+      "D": "prova testemunhal obrigatória.",
+      "E": "norma aplicável apenas se houver homologação pelo Executivo."
+    },
+    "correta": "B",
+    "justificativa": "As anotações extraem do art. 376 do CPC a equivalência do direito estrangeiro a outros direitos cuja prova de teor e vigência pode ser exigida pelo juiz."
+  },
+  {
+    "id": 28,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "difícil",
+    "enunciado": "A leitura conjunta do art. 14 da LINDB e do art. 376 do CPC, nas anotações, conduz à conclusão de que:",
+    "alternativas": {
+      "A": "o juiz perde o dever de buscar direito estrangeiro quando nenhuma parte o prova espontaneamente.",
+      "B": "a prova do direito estrangeiro é faculdade vinculada à determinação judicial, sem eliminar a aplicação de ofício.",
+      "C": "a lei estrangeira só pode ser provada por certidão consular.",
+      "D": "o direito estrangeiro é inaplicável quando o magistrado não o conhece previamente.",
+      "E": "a parte autora deve escolher entre LINDB e CPC antes da citação."
+    },
+    "correta": "B",
+    "justificativa": "O juiz pode exigir prova de quem invoca a lei estrangeira, mas também pode conhecê-la ou buscá-la por iniciativa própria."
+  },
+  {
+    "id": 29,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "médio",
+    "enunciado": "Na prática forense, as anotações recomendam que o advogado que depende de direito estrangeiro:",
+    "alternativas": {
+      "A": "aguarde o juiz pesquisar sozinho, para evitar ônus argumentativo.",
+      "B": "apresente o conteúdo estrangeiro de modo claro, com materiais persuasivos e acessíveis.",
+      "C": "limite-se a alegar que a lei brasileira é parecida.",
+      "D": "junte apenas textos sem tradução, pois o juiz deve dominar o idioma estrangeiro.",
+      "E": "substitua o direito estrangeiro por princípios gerais do direito brasileiro."
+    },
+    "correta": "B",
+    "justificativa": "Embora exista dever de aplicação de ofício, a realidade prática recomenda atuação diligente da parte para demonstrar teor, vigência e interpretação do direito estrangeiro."
+  },
+  {
+    "id": 30,
+    "topico": "Estados não reconhecidos e pluralismo jurídico",
+    "dificuldade": "difícil",
+    "enunciado": "A doutrina da One Voice, associada à abordagem normativa sobre Estados não reconhecidos, busca evitar que:",
+    "alternativas": {
+      "A": "o Judiciário aplique lei estrangeira de país reconhecido por tratado.",
+      "B": "o Judiciário adote, na prática, posição que conflite com a política externa fixada pelo Executivo.",
+      "C": "o Executivo participe de relações internacionais em nome do Estado.",
+      "D": "a regra de conexão do foro seja interpretada pela lex fori.",
+      "E": "a ordem pública internacional varie no tempo."
+    },
+    "correta": "B",
+    "justificativa": "A ideia é que o Estado fale com uma só voz nas relações internacionais; por isso, nessa visão, o juiz não aplicaria direito de entidade não reconhecida pelo Executivo."
+  },
+  {
+    "id": 31,
+    "topico": "Estados não reconhecidos e pluralismo jurídico",
+    "dificuldade": "médio",
+    "enunciado": "Pela abordagem factual atribuída ao Brasil nas anotações, se uma pessoa é domiciliada em território não reconhecido, a juíza brasileira deve tender a aplicar:",
+    "alternativas": {
+      "A": "a lei que efetivamente rege a vida civil naquele território, sem que isso importe reconhecimento diplomático.",
+      "B": "a lei brasileira, porque a falta de reconhecimento impede qualquer referência externa.",
+      "C": "a lei escolhida pelo Poder Executivo caso a caso.",
+      "D": "a lei de um terceiro país neutro, para preservar imparcialidade.",
+      "E": "apenas costumes religiosos, afastando o direito estatal local."
+    },
+    "correta": "A",
+    "justificativa": "Aplicar o direito factual não é reconhecer politicamente o Estado; é resolver a lide privada conforme a realidade jurídica concreta."
+  },
+  {
+    "id": 32,
+    "topico": "Estados não reconhecidos e pluralismo jurídico",
+    "dificuldade": "difícil",
+    "enunciado": "Nas anotações, a consideração de normas religiosas ou comunitárias em comunidades tradicionais depende, tecnicamente, de qual caminho?",
+    "alternativas": {
+      "A": "O juiz brasileiro abandona a regra de conexão e aplica diretamente a norma religiosa.",
+      "B": "A regra de conexão leva ao direito estatal estrangeiro, e dentro dele se verifica eventual reconhecimento ou tolerância das normas comunitárias.",
+      "C": "A comunidade escolhe a lei brasileira por autonomia da vontade sucessória.",
+      "D": "A ordem pública interna converte o costume em tratado internacional.",
+      "E": "O direito não estatal é aplicado apenas se coincidir integralmente com o Código Civil brasileiro."
+    },
+    "correta": "B",
+    "justificativa": "As anotações propõem duas etapas: localizar o direito estatal indicado e, dentro dele, verificar se há reconhecimento, remissão ou tolerância das normas efetivamente vividas pela comunidade."
+  },
+  {
+    "id": 33,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "médio",
+    "enunciado": "A distinção entre ordem pública interna e ordem pública internacional está corretamente formulada em qual alternativa?",
+    "alternativas": {
+      "A": "A interna limita a autonomia privada em relações domésticas; a internacional funciona como barreira à aplicação de direito estrangeiro ou ao reconhecimento de atos externos.",
+      "B": "A interna só existe em tratados; a internacional só existe no Código Civil.",
+      "C": "A interna e a internacional têm o mesmo conteúdo e a mesma função, variando apenas o nome.",
+      "D": "A internacional depende de consenso mundial sobre direitos humanos para ser aplicada.",
+      "E": "A interna afasta direito estrangeiro sempre que houver norma cogente brasileira diferente."
+    },
+    "correta": "A",
+    "justificativa": "A ordem pública interna reúne normas cogentes domésticas; a internacional protege valores essencialíssimos do foro contra efeitos externos intoleráveis."
+  },
+  {
+    "id": 34,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "médio",
+    "enunciado": "A frase 'diferente não é suficiente', usada nas anotações, significa que:",
+    "alternativas": {
+      "A": "toda divergência entre direito estrangeiro e brasileiro deve ser resolvida por direito uniforme.",
+      "B": "a lei estrangeira só é afastada se, no caso concreto, produzir resultado ofensivo a valor essencialíssimo do foro.",
+      "C": "a ordem pública internacional não pode ser aplicada pelo juiz brasileiro.",
+      "D": "a lei estrangeira precisa ser idêntica à brasileira para produzir efeitos.",
+      "E": "a diferença legislativa demonstra fraude à lei."
+    },
+    "correta": "B",
+    "justificativa": "O DIPriv pressupõe tolerância à diferença. A ordem pública internacional exige choque concreto com valores essenciais, não mera divergência normativa."
+  },
+  {
+    "id": 35,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "difícil",
+    "enunciado": "Qual conjunto corresponde aos pressupostos cumulativos para afastar lei estrangeira com base no art. 17 da LINDB, segundo as anotações?",
+    "alternativas": {
+      "A": "norma brasileira cogente, interesse econômico nacional e ausência de tratado.",
+      "B": "jurisdição brasileira, bem situado no Brasil e pedido das partes.",
+      "C": "valor essencialíssimo, resultado manifestamente chocante e violação in concreto.",
+      "D": "diferença legislativa, dificuldade de prova e nacionalidade brasileira.",
+      "E": "reenvio, fraude à lei e questão prévia."
+    },
+    "correta": "C",
+    "justificativa": "As anotações indicam três pressupostos: valor essencial, resultado manifesto/chocante e análise concreta da aplicação da norma estrangeira."
+  },
+  {
+    "id": 36,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "difícil",
+    "enunciado": "No exemplo da lei estrangeira que prevê imprescritibilidade, por que a ordem pública pode não afastá-la em um caso ajuizado apenas seis anos após o fato?",
+    "alternativas": {
+      "A": "Porque a imprescritibilidade estrangeira é sempre compatível com a segurança jurídica brasileira.",
+      "B": "Porque a análise deve ser concreta; se o resultado prático não choca a segurança jurídica, a lei estrangeira pode ser aplicada.",
+      "C": "Porque prazos prescricionais são sempre questões processuais pela lex fori brasileira.",
+      "D": "Porque o art. 17 da LINDB só se aplica a sentenças estrangeiras.",
+      "E": "Porque a lei brasileira não possui regras de prescrição."
+    },
+    "correta": "B",
+    "justificativa": "A ordem pública internacional não censura o direito estrangeiro em abstrato. É necessário verificar o impacto concreto daquela aplicação no caso julgado."
+  },
+  {
+    "id": 37,
+    "topico": "Conflito móvel",
+    "dificuldade": "difícil",
+    "enunciado": "No exemplo do quadro comprado em Paris e roubado depois de entrar no Brasil, a dificuldade jurídica decorre principalmente de que:",
+    "alternativas": {
+      "A": "o contrato internacional é nulo se não for celebrado no Brasil.",
+      "B": "o bem móvel mudou de localização, e a lei francesa e a brasileira tratam de modo diferente a transferência da propriedade.",
+      "C": "a lei brasileira proíbe a compra de bens móveis no exterior.",
+      "D": "o reenvio francês devolve a matéria ao direito brasileiro.",
+      "E": "a propriedade de bens móveis segue a nacionalidade do vendedor."
+    },
+    "correta": "B",
+    "justificativa": "O suporte fático do elemento de conexão 'situação do bem' mudou no tempo, e os direitos francês e brasileiro têm soluções distintas sobre eficácia real da compra e venda."
+  },
+  {
+    "id": 38,
+    "topico": "Fraude à lei",
+    "dificuldade": "difícil",
+    "enunciado": "Forum shopping e fraude à lei se distinguem porque o forum shopping, nas anotações:",
+    "alternativas": {
+      "A": "é estratégia de escolha entre jurisdições competentes e não é ilícito por si só.",
+      "B": "exige necessariamente a alteração artificial de nacionalidade.",
+      "C": "produz a mesma consequência da fraude: desconsideração automática do foro escolhido.",
+      "D": "só ocorre quando o direito estrangeiro não é provado.",
+      "E": "é modalidade de reenvio de segundo grau."
+    },
+    "correta": "A",
+    "justificativa": "Forum shopping é conduta estratégica do advogado diante de jurisdições disponíveis; não se confunde, por si, com manipulação fraudulenta de ponto de conexão."
+  },
+  {
+    "id": 39,
+    "topico": "Qualificação",
+    "dificuldade": "médio",
+    "enunciado": "A qualificação pela lex fori foi apontada como adotada no Brasil porque:",
+    "alternativas": {
+      "A": "obriga a aplicar sempre o direito material brasileiro.",
+      "B": "interpreta a regra de conexão segundo o ordenamento ao qual ela pertence, sendo a solução mais viável na prática.",
+      "C": "dispensa a distinção entre objeto e elemento de conexão.",
+      "D": "impede que se aplique direito estrangeiro em sucessões.",
+      "E": "substitui regras de conexão por regras de competência interna."
+    },
+    "correta": "B",
+    "justificativa": "Qualificar pela lex fori significa interpretar a regra de conexão brasileira segundo os conceitos do próprio sistema brasileiro de DIPriv, sem impedir que ela aponte direito estrangeiro."
+  },
+  {
+    "id": 40,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "médio",
+    "enunciado": "A relatividade temporal da ordem pública internacional fica ilustrada, nas anotações, pelo exemplo:",
+    "alternativas": {
+      "A": "da mudança da capacidade civil testamentária entre Escócia e Brasil.",
+      "B": "da alteração histórica brasileira sobre a dissolubilidade do casamento e o divórcio.",
+      "C": "da regra brasileira que veda o reenvio pelo art. 16 da LINDB.",
+      "D": "do parecer de dois advogados previsto no Código Bustamante.",
+      "E": "da regra de conexão alternativa no direito italiano."
+    },
+    "correta": "B",
+    "justificativa": "O conteúdo da ordem pública muda com o tempo; o divórcio, antes incompatível com a ordem brasileira, passou a integrar uma compreensão oposta no presente."
+  },
+  {
+    "id": 41,
+    "topico": "Introdução e pluralismo jurídico",
+    "dificuldade": "médio",
+    "enunciado": "Em uma demanda no Brasil, a controvérsia envolve a validade formal de um testamento feito no exterior. A primeira atitude metodologicamente correta, segundo as anotações, é:",
+    "alternativas": {
+      "A": "Aplicar diretamente o Código Civil brasileiro, pois o processo tramita no Brasil.",
+      "B": "Verificar, a partir do DIPriv brasileiro, qual regra de conexão indica o ordenamento aplicável.",
+      "C": "Adotar o direito do país que ofereça a solução material mais parecida com a brasileira.",
+      "D": "Afastar o direito estrangeiro, pois sucessão causa efeitos patrimoniais no território nacional.",
+      "E": "Escolher livremente entre a lei do domicílio e a lei da nacionalidade do falecido."
+    },
+    "correta": "B",
+    "justificativa": "O ponto de partida é o DIPriv do foro. O juiz brasileiro consulta as regras de conexão brasileiras para identificar o direito aplicável."
+  },
+  {
+    "id": 42,
+    "topico": "Introdução e pluralismo jurídico",
+    "dificuldade": "difícil",
+    "enunciado": "A distinção entre direito uniforme e método conflitual é relevante porque:",
+    "alternativas": {
+      "A": "O direito uniforme elimina a divergência mediante disciplina comum, enquanto o método conflitual convive com a pluralidade e escolhe o ordenamento aplicável.",
+      "B": "O direito uniforme é aplicado apenas por tribunais internacionais, enquanto o método conflitual é aplicado apenas em arbitragens privadas.",
+      "C": "O método conflitual substitui a lei estrangeira por princípios gerais, enquanto o direito uniforme mantém a lei nacional de cada parte.",
+      "D": "O direito uniforme se limita a temas processuais, enquanto o método conflitual se limita a temas penais.",
+      "E": "O método conflitual elimina a necessidade de qualificação, enquanto o direito uniforme exige qualificação pela lex causae."
+    },
+    "correta": "A",
+    "justificativa": "As anotações contrapõem a eliminação da divergência por normas uniformes à acomodação da diversidade pelo método conflitual."
+  },
+  {
+    "id": 43,
+    "topico": "Regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Afirmar que uma regra de conexão é indireta significa que ela:",
+    "alternativas": {
+      "A": "Decide o mérito por meio de cláusulas gerais do direito brasileiro.",
+      "B": "Indica o ordenamento em que a solução material deverá ser buscada.",
+      "C": "Autoriza o juiz a escolher o direito que produza o resultado mais justo.",
+      "D": "Substitui o direito estrangeiro por costumes internacionais.",
+      "E": "Incide apenas quando existe tratado internacional incorporado ao direito brasileiro."
+    },
+    "correta": "B",
+    "justificativa": "A regra de conexão não resolve diretamente o mérito; ela aponta qual direito material deverá fornecer a resposta."
+  },
+  {
+    "id": 44,
+    "topico": "Regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Em uma regra que submete bens imóveis à lei do local em que se situam, o elemento de conexão é:",
+    "alternativas": {
+      "A": "A categoria 'bens imóveis'.",
+      "B": "A solução material prevista no Código Civil.",
+      "C": "O local da situação do bem.",
+      "D": "O tribunal competente para julgar a causa.",
+      "E": "O valor econômico do imóvel."
+    },
+    "correta": "C",
+    "justificativa": "O elemento de conexão é o fator de ligação com um ordenamento, como domicílio, nacionalidade, local da celebração ou situação do bem."
+  },
+  {
+    "id": 45,
+    "topico": "Regras de conexão",
+    "dificuldade": "difícil",
+    "enunciado": "Duas ordens jurídicas dão soluções materiais diferentes para a quota sucessória do cônjuge e também usam critérios diversos para definir a lei da sucessão. Nesse cenário, há:",
+    "alternativas": {
+      "A": "Apenas conflito de primeiro grau, pois a divergência material absorve qualquer divergência de conexão.",
+      "B": "Apenas conflito de segundo grau, pois o tema sucessório dispensa comparação de soluções materiais.",
+      "C": "Conflito de primeiro grau quanto às soluções materiais e de segundo grau quanto às regras de conexão.",
+      "D": "Fraude à lei, caso uma das leis seja mais favorável ao cônjuge sobrevivente.",
+      "E": "Questão prévia, pois toda sucessão depende da validade de relações familiares."
+    },
+    "correta": "C",
+    "justificativa": "O conflito de primeiro grau diz respeito às respostas materiais distintas; o de segundo grau surge quando os países usam regras de conexão diferentes."
+  },
+  {
+    "id": 46,
+    "topico": "Classificação das regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Uma norma que apenas define quando a lei brasileira incide, sem indicar a eventual aplicação de lei estrangeira, aproxima-se da classificação de regra:",
+    "alternativas": {
+      "A": "Bilateral.",
+      "B": "Unilateral.",
+      "C": "Cumulativa.",
+      "D": "Escalonada.",
+      "E": "Alternativa."
+    },
+    "correta": "B",
+    "justificativa": "A regra unilateral preocupa-se em delimitar a incidência do próprio direito do foro, diferentemente da bilateral, que pode apontar para direito nacional ou estrangeiro."
+  },
+  {
+    "id": 47,
+    "topico": "Classificação das regras de conexão",
+    "dificuldade": "difícil",
+    "enunciado": "A cautela quanto à bilateralização de regras unilaterais é maior quando a norma envolvida pertence ao direito público porque:",
+    "alternativas": {
+      "A": "As anotações indicam que normas de direito público, em regra, não comportam extensão analógica bilateralizante.",
+      "B": "As normas de direito público são consideradas direito estrangeiro para fins de prova no CPC.",
+      "C": "A bilateralização converte automaticamente o tema em questão prévia dependente.",
+      "D": "As normas públicas dependem de reenvio de segundo grau para produzir efeitos.",
+      "E": "A unilateralidade torna o elemento de conexão irrelevante para a solução do caso."
+    },
+    "correta": "A",
+    "justificativa": "O material destaca cautela na bilateralização e ressalta que regras de direito público, em regra, não comportam esse tipo de extensão."
+  },
+  {
+    "id": 48,
+    "topico": "Classificação das regras de conexão",
+    "dificuldade": "médio",
+    "enunciado": "Uma regra que manda aplicar primeiro a lei do domicílio e, na falta deste, a lei da residência habitual utiliza elementos de conexão:",
+    "alternativas": {
+      "A": "Cumulativos.",
+      "B": "Instantâneos.",
+      "C": "Escalonados.",
+      "D": "Unilaterais.",
+      "E": "Imóveis."
+    },
+    "correta": "C",
+    "justificativa": "Há escalonamento quando a regra estabelece um elemento prioritário e outro subsidiário."
+  },
+  {
+    "id": 49,
+    "topico": "Qualificação",
+    "dificuldade": "médio",
+    "enunciado": "A qualificação é decisiva no DIPriv porque:",
+    "alternativas": {
+      "A": "Permite definir a categoria jurídica do problema e, com isso, selecionar a regra de conexão pertinente.",
+      "B": "Permite ao juiz dispensar a análise do elemento de conexão quando o caso tem conexão internacional.",
+      "C": "Transforma direito estrangeiro em fato sujeito à confissão das partes.",
+      "D": "Serve apenas para diferenciar competência interna e competência internacional.",
+      "E": "É uma etapa posterior à aplicação da ordem pública internacional."
+    },
+    "correta": "A",
+    "justificativa": "Qualificar é interpretar a regra de conexão para enquadrar o problema em uma categoria, como capacidade, bens, obrigações ou sucessões."
+  },
+  {
+    "id": 50,
+    "topico": "Qualificação",
+    "dificuldade": "difícil",
+    "enunciado": "A crítica de circularidade dirigida à qualificação pela lex causae decorre do fato de que:",
+    "alternativas": {
+      "A": "A lei aplicável ao mérito depende da qualificação, mas a lex causae exigiria conhecer essa lei antes de qualificar.",
+      "B": "A lex causae exige sempre a aplicação do direito brasileiro, ainda quando a regra de conexão indique direito estrangeiro.",
+      "C": "A lex causae impede que a ordem pública internacional seja invocada ao final do raciocínio.",
+      "D": "A lei estrangeira deve ser provada por quem a invoca, o que afasta qualquer possibilidade de qualificação.",
+      "E": "A qualificação autônoma substitui a lex causae em matérias de família e sucessões."
+    },
+    "correta": "A",
+    "justificativa": "A dificuldade é lógica: a lei aplicável seria definida pela qualificação, mas a teoria pretende qualificar segundo uma lei ainda não identificada."
+  },
+  {
+    "id": 51,
+    "topico": "Qualificação",
+    "dificuldade": "difícil",
+    "enunciado": "No exemplo da venda de ascendente para descendente, as anotações indicam que a exigência de consentimento deve ser vista sobretudo pela ótica:",
+    "alternativas": {
+      "A": "Da sucessão, pela função de proteção contra antecipação indevida de vantagens hereditárias.",
+      "B": "Do processo, pois o consentimento apenas define legitimidade para agir.",
+      "C": "Do direito penal, pois a venda sem anuência configura fraude patrimonial típica.",
+      "D": "Da nacionalidade, porque a relação entre ascendente e descendente é estatutária.",
+      "E": "Do reenvio, pois a anuência só é exigível quando a lei estrangeira devolve ao foro."
+    },
+    "correta": "A",
+    "justificativa": "O material destaca a função sucessória da exigência de consentimento, orientando a qualificação para sucessões."
+  },
+  {
+    "id": 52,
+    "topico": "Qualificação",
+    "dificuldade": "médio",
+    "enunciado": "No exemplo do benefício de ordem, a lei aplicável pode mudar conforme a qualificação porque o instituto pode ser entendido como:",
+    "alternativas": {
+      "A": "Processual, atraindo a lex fori, ou obrigacional, atraindo o direito aplicável ao contrato.",
+      "B": "Penal, atraindo a territorialidade, ou administrativo, atraindo a lei da autoridade fiscal.",
+      "C": "Sucessório, atraindo o último domicílio do falecido, ou real, atraindo a situação do bem.",
+      "D": "Familiar, atraindo o domicílio dos cônjuges, ou societário, atraindo a sede da empresa.",
+      "E": "Constitucional, atraindo a ordem pública, ou consuetudinário, atraindo prova por testemunhas."
+    },
+    "correta": "A",
+    "justificativa": "As anotações usam o benefício de ordem para mostrar que o enquadramento como matéria processual ou obrigacional altera a lei aplicável."
+  },
+  {
+    "id": 53,
+    "topico": "Reenvio",
+    "dificuldade": "médio",
+    "enunciado": "O reenvio pressupõe que a referência ao direito estrangeiro seja compreendida como referência:",
+    "alternativas": {
+      "A": "Apenas às normas materiais estrangeiras, excluídas as regras de conexão.",
+      "B": "Ao direito estrangeiro inteiro, incluindo suas regras de conexão.",
+      "C": "Aos costumes internacionais aceitos pelas partes.",
+      "D": "Aos tratados multilaterais assinados pelo foro, ainda que não incorporados.",
+      "E": "À ordem pública internacional do país estrangeiro."
+    },
+    "correta": "B",
+    "justificativa": "O problema do reenvio surge porque se discute se a lei estrangeira indicada inclui também suas próprias regras de conexão."
+  },
+  {
+    "id": 54,
+    "topico": "Reenvio",
+    "dificuldade": "difícil",
+    "enunciado": "Em um caso julgado no Brasil, a regra brasileira aponta para o direito do País X; a regra de conexão do País X aponta para o direito do País Y. Em tese, antes da incidência do art. 16 da LINDB, essa situação seria classificada como:",
+    "alternativas": {
+      "A": "Reenvio de primeiro grau, pois o País X devolve a matéria ao foro brasileiro.",
+      "B": "Reenvio de segundo grau, pois a remissão segue para um terceiro ordenamento.",
+      "C": "Questão prévia independente, pois há uma relação entre três países.",
+      "D": "Fraude à lei, pois a remissão a país terceiro afasta norma cogente.",
+      "E": "Conflito móvel, pois houve mudança do suporte fático do elemento de conexão."
+    },
+    "correta": "B",
+    "justificativa": "A transmissão para um terceiro país corresponde ao reenvio de segundo grau; a devolução ao foro seria reenvio de primeiro grau."
+  },
+  {
+    "id": 55,
+    "topico": "Reenvio",
+    "dificuldade": "difícil",
+    "enunciado": "Ao vedar o reenvio, o art. 16 da LINDB orienta o juiz brasileiro, quando a lei estrangeira for indicada, a:",
+    "alternativas": {
+      "A": "Aplicar a disposição estrangeira sem computar remissões feitas por ela a outra lei.",
+      "B": "Aplicar a lei brasileira por ordem pública em qualquer caso com conexão internacional.",
+      "C": "Remeter a causa ao tribunal estrangeiro materialmente mais próximo.",
+      "D": "Escolher entre a devolução e a transmissão conforme a conveniência do resultado.",
+      "E": "Exigir que as partes substituam a regra de conexão por cláusula de eleição de lei."
+    },
+    "correta": "A",
+    "justificativa": "As anotações registram que o art. 16 da LINDB manda considerar a disposição da lei estrangeira sem computar remissões a outra lei."
+  },
+  {
+    "id": 56,
+    "topico": "Reenvio",
+    "dificuldade": "médio",
+    "enunciado": "O caso Forgo é lembrado nas anotações principalmente para ilustrar:",
+    "alternativas": {
+      "A": "A aceitação da remissão feita pela regra estrangeira de conexão de volta ao foro.",
+      "B": "A diferença entre ordem pública interna e ordem pública internacional.",
+      "C": "A aplicação factual de normas de Estados não reconhecidos.",
+      "D": "A impossibilidade de provar direito estrangeiro por pareceres jurídicos.",
+      "E": "A caracterização de fraude à lei por alteração artificial de nacionalidade."
+    },
+    "correta": "A",
+    "justificativa": "No exemplo, a regra francesa apontava para a Baviera, e a regra bávara devolvia para a França; a corte francesa aceitou a devolução."
+  },
+  {
+    "id": 57,
+    "topico": "Fraude à lei",
+    "dificuldade": "médio",
+    "enunciado": "Para que haja fraude à lei no DIPriv, a alteração do elemento de conexão deve ser relevante porque:",
+    "alternativas": {
+      "A": "A manipulação precisa afetar o critério que determina o direito aplicável.",
+      "B": "Toda alteração patrimonial entre países é presumida fraudulenta.",
+      "C": "A simples escolha de foro estrangeiro equivale a afastamento de norma cogente.",
+      "D": "A existência de lei estrangeira mais favorável basta para invalidar o ato.",
+      "E": "O direito brasileiro considera irrelevante a intenção das partes."
+    },
+    "correta": "A",
+    "justificativa": "O elemento objetivo exige alteração real de fato ou de direito que tenha importância para a regra de conexão."
+  },
+  {
+    "id": 58,
+    "topico": "Fraude à lei",
+    "dificuldade": "difícil",
+    "enunciado": "Uma pessoa muda validamente seu domicílio para outro país por motivos profissionais e, incidentalmente, passa a se beneficiar de lei sucessória diversa. Com base nas anotações, a fraude à lei tende a não se configurar se faltar:",
+    "alternativas": {
+      "A": "O elemento subjetivo de intenção deliberada de afastar a norma originalmente competente.",
+      "B": "O pluralismo jurídico entre os ordenamentos envolvidos.",
+      "C": "A existência de conflito de primeiro grau.",
+      "D": "A aplicação de regra de conexão bilateral.",
+      "E": "A possibilidade de prova do direito estrangeiro por documentos."
+    },
+    "correta": "A",
+    "justificativa": "A fraude exige, além da alteração objetiva, intenção de manipular o elemento de conexão para afastar norma cogente."
+  },
+  {
+    "id": 59,
+    "topico": "Fraude à lei",
+    "dificuldade": "difícil",
+    "enunciado": "No caso Caron, a conversão de imóvel francês em cotas sociais é relevante para a teoria da fraude à lei porque buscava:",
+    "alternativas": {
+      "A": "Alterar a qualificação e a regra de conexão sucessória para escapar da legítima.",
+      "B": "Permitir reenvio de segundo grau para país que reconhecia o divórcio.",
+      "C": "Submeter a validade do casamento à lei processual do foro.",
+      "D": "Demonstrar a impossibilidade de aplicar direito de Estado não reconhecido.",
+      "E": "Converter ordem pública internacional em mera ordem pública interna."
+    },
+    "correta": "A",
+    "justificativa": "As anotações apresentam Caron como tentativa de modificar artificialmente o tratamento jurídico do bem para afastar a regra sucessória protetiva da legítima."
+  },
+  {
+    "id": 60,
+    "topico": "Fraude à lei",
+    "dificuldade": "médio",
+    "enunciado": "A consequência típica da fraude à lei, conforme as anotações, consiste em:",
+    "alternativas": {
+      "A": "Desconsiderar a alteração fraudulenta para fins de DIPriv e reconstruir o cenário sem a manipulação.",
+      "B": "Declarar inexistente todo ato praticado no exterior, inclusive perante o Estado estrangeiro.",
+      "C": "Aplicar automaticamente a ordem pública internacional sem análise concreta.",
+      "D": "Substituir a lei aplicável por direito uniforme criado pelo juiz.",
+      "E": "Reconhecer a autonomia da vontade como fundamento suficiente da manipulação."
+    },
+    "correta": "A",
+    "justificativa": "O foco não é anular o ato estrangeiro em si, mas neutralizar a alteração fraudulenta para identificar a lei que incidiria sem a manipulação."
+  },
+  {
+    "id": 61,
+    "topico": "Fraude à lei",
+    "dificuldade": "difícil",
+    "enunciado": "A escolha de lei aplicável pelas partes, quando admitida pelo próprio sistema, tende a não configurar fraude à lei porque:",
+    "alternativas": {
+      "A": "Pode faltar o elemento jurídico, já que o afastamento da norma decorre de autorização do ordenamento.",
+      "B": "Dispensa a existência de elemento objetivo e subjetivo.",
+      "C": "Transforma qualquer norma cogente em norma dispositiva.",
+      "D": "Produz reenvio obrigatório ao país escolhido pelas partes.",
+      "E": "Impede a incidência de ordem pública internacional no caso concreto."
+    },
+    "correta": "A",
+    "justificativa": "As anotações afirmam que a autonomia autorizada pelo sistema pode afastar a fraude por ausência do elemento jurídico."
+  },
+  {
+    "id": 62,
+    "topico": "Questão prévia",
+    "dificuldade": "médio",
+    "enunciado": "Uma questão é considerada prévia quando:",
+    "alternativas": {
+      "A": "Precisa ser decidida para que a questão principal possa ser resolvida.",
+      "B": "É necessariamente julgada antes da competência internacional.",
+      "C": "Envolve apenas matéria processual, sem impacto no mérito.",
+      "D": "Tem lei aplicável idêntica à da questão principal por definição.",
+      "E": "Aparece apenas em causas sucessórias com bens em mais de um país."
+    },
+    "correta": "A",
+    "justificativa": "Questões prévias, preliminares ou incidentes surgem em função da questão principal e condicionam sua solução."
+  },
+  {
+    "id": 63,
+    "topico": "Questão prévia",
+    "dificuldade": "difícil",
+    "enunciado": "Na conexão independente, a questão prévia é resolvida:",
+    "alternativas": {
+      "A": "Pela regra de conexão do foro aplicável à própria questão prévia.",
+      "B": "Pela lei material da questão principal, sem nova qualificação.",
+      "C": "Pelas regras de conexão do direito estrangeiro indicado para o mérito principal.",
+      "D": "Pela lei brasileira de forma automática, por se tratar de incidente.",
+      "E": "Pela ordem pública internacional, antes de identificar qualquer lei aplicável."
+    },
+    "correta": "A",
+    "justificativa": "Na conexão independente, a questão prévia não é absorvida pela lei da questão principal; ela recebe tratamento conflitual próprio pelo foro."
+  },
+  {
+    "id": 64,
+    "topico": "Questão prévia",
+    "dificuldade": "difícil",
+    "enunciado": "O art. 8º da Convenção Interamericana sobre Normas Gerais de DIPriv é importante nas anotações porque:",
+    "alternativas": {
+      "A": "Afirma que as questões prévias não devem necessariamente ser resolvidas pela lei da questão principal.",
+      "B": "Determina a conexão dependente como solução obrigatória para matérias de família.",
+      "C": "Revoga o art. 16 da LINDB nos casos de reenvio de primeiro grau.",
+      "D": "Impede que o juiz brasileiro exija prova do direito estrangeiro.",
+      "E": "Cria regra uniforme de sucessão para países americanos."
+    },
+    "correta": "A",
+    "justificativa": "A redação do dispositivo é usada para mostrar que a questão prévia não fica automaticamente submetida à lei da questão principal."
+  },
+  {
+    "id": 65,
+    "topico": "Questão prévia",
+    "dificuldade": "médio",
+    "enunciado": "No exemplo das anotações envolvendo prescrição e casamento, o casamento aparece como questão prévia porque:",
+    "alternativas": {
+      "A": "A validade do casamento condiciona a aplicação da regra segundo a qual a prescrição não corre entre cônjuges.",
+      "B": "A prescrição é matéria de estado civil e por isso depende da lei do casamento.",
+      "C": "A existência de contrato regido por direito português torna todo tema familiar irrelevante.",
+      "D": "O casamento deve ser julgado pelo mesmo direito da prescrição em qualquer hipótese.",
+      "E": "A prescrição contratual é exemplo típico de reenvio de segundo grau."
+    },
+    "correta": "A",
+    "justificativa": "A questão principal é a prescrição; para saber se ela corre entre as partes, pode ser necessário decidir antes se o casamento é válido."
+  },
+  {
+    "id": 66,
+    "topico": "Conflito móvel",
+    "dificuldade": "médio",
+    "enunciado": "O conflito móvel ocorre quando:",
+    "alternativas": {
+      "A": "Muda, no tempo, a concretização espacial do elemento de conexão, como domicílio ou situação de bem móvel.",
+      "B": "Dois países adotam soluções materiais divergentes para o mesmo contrato.",
+      "C": "A regra estrangeira devolve a competência legislativa ao foro brasileiro.",
+      "D": "A parte escolhe foro estrangeiro para obter decisão mais favorável.",
+      "E": "O juiz afasta direito estrangeiro por violação concreta à ordem pública."
+    },
+    "correta": "A",
+    "justificativa": "O elemento de conexão permanece o mesmo, mas seu suporte fático se desloca no tempo, gerando sucessão de leis potencialmente aplicáveis."
+  },
+  {
+    "id": 67,
+    "topico": "Conflito móvel",
+    "dificuldade": "difícil",
+    "enunciado": "Uma regra baseada no lugar de celebração do casamento tende a não gerar conflito móvel porque:",
+    "alternativas": {
+      "A": "O elemento é instantâneo, definido no momento da celebração.",
+      "B": "O casamento é sempre matéria de ordem pública internacional.",
+      "C": "A regra de conexão se torna unilateral após a celebração.",
+      "D": "O direito estrangeiro não pode reger formalidades matrimoniais.",
+      "E": "O deslocamento posterior dos cônjuges produz reenvio obrigatório ao foro."
+    },
+    "correta": "A",
+    "justificativa": "As anotações afirmam que elementos instantâneos, como lugar de celebração, são fixos e por isso não geram conflito móvel."
+  },
+  {
+    "id": 68,
+    "topico": "Conflito móvel",
+    "dificuldade": "médio",
+    "enunciado": "A solução do fracionamento no conflito móvel significa que:",
+    "alternativas": {
+      "A": "A lei antiga rege fatos anteriores à mudança e a lei nova rege fatos posteriores.",
+      "B": "A lei nova retroage para disciplinar todo o período anterior.",
+      "C": "A lei antiga permanece aplicável a todos os efeitos futuros.",
+      "D": "O juiz escolhe a lei mais favorável ao credor da relação jurídica.",
+      "E": "A regra de conexão é convertida em regra de direito material uniforme."
+    },
+    "correta": "A",
+    "justificativa": "No fracionamento, distribuem-se os efeitos no tempo: lei antiga para o período anterior à mudança e lei nova para o período posterior."
+  },
+  {
+    "id": 69,
+    "topico": "Conflito móvel",
+    "dificuldade": "difícil",
+    "enunciado": "O exemplo do Protocolo da Haia de 2007 sobre alimentos, citado nas anotações, ilustra fracionamento porque:",
+    "alternativas": {
+      "A": "A mudança da residência habitual do credor faz incidir a lei da nova residência a partir da mudança.",
+      "B": "A obrigação alimentar passa a ser regida retroativamente pela lei da nacionalidade do devedor.",
+      "C": "A lei do foro substitui a lei estrangeira por razões de ordem pública interna.",
+      "D": "O reenvio de primeiro grau é aceito para harmonizar a solução internacional.",
+      "E": "A conexão é fixada no lugar de celebração do casamento dos genitores."
+    },
+    "correta": "A",
+    "justificativa": "A lei da nova residência habitual incide apenas a partir da mudança, separando temporalmente os regimes aplicáveis."
+  },
+  {
+    "id": 70,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "médio",
+    "enunciado": "Segundo as anotações, quando a regra de conexão brasileira aponta para direito estrangeiro, a juíza brasileira deve:",
+    "alternativas": {
+      "A": "Buscar o conteúdo do direito estrangeiro, tratando-o como norma jurídica, embora possa exigir prova de teor e vigência.",
+      "B": "Aplicar direito brasileiro por falta de jurisdição do Estado estrangeiro.",
+      "C": "Extinguir o processo para que a causa seja proposta no exterior.",
+      "D": "Aplicar apenas princípios gerais de direito, sem consultar fontes estrangeiras.",
+      "E": "Submeter a lei estrangeira à escolha das partes, sem atuação de ofício."
+    },
+    "correta": "A",
+    "justificativa": "O direito estrangeiro é tratado como norma jurídica; os arts. 14 da LINDB e 376 do CPC permitem exigir prova de teor e vigência."
+  },
+  {
+    "id": 71,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "difícil",
+    "enunciado": "A recomendação prática para o advogado, embora haja dever judicial de aplicação de ofício do direito estrangeiro, é:",
+    "alternativas": {
+      "A": "Apresentar o conteúdo do direito estrangeiro de forma clara, com fontes, traduções, doutrina, precedentes e pareceres quando úteis.",
+      "B": "Evitar juntar material estrangeiro, pois isso transforma norma em fato controverso.",
+      "C": "Pedir a aplicação subsidiária do direito brasileiro sem demonstrar o teor da lei estrangeira.",
+      "D": "Invocar ordem pública internacional para dispensar a prova de qualquer fonte estrangeira.",
+      "E": "Solicitar que o juiz aplique somente tratados de direito uniforme."
+    },
+    "correta": "A",
+    "justificativa": "As anotações distinguem o dever de aplicação de ofício da estratégia forense de facilitar a identificação persuasiva do direito estrangeiro."
+  },
+  {
+    "id": 72,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "médio",
+    "enunciado": "O art. 376 do CPC é mencionado nas anotações porque:",
+    "alternativas": {
+      "A": "Coloca o direito estrangeiro em patamar semelhante ao direito municipal, estadual e consuetudinário quanto à prova de teor e vigência.",
+      "B": "Revoga a regra de conexão da LINDB para obrigações internacionais.",
+      "C": "Estabelece a conexão dependente para questões prévias familiares.",
+      "D": "Autoriza o reenvio de primeiro grau quando houver harmonia internacional de soluções.",
+      "E": "Define os três pressupostos da ordem pública internacional."
+    },
+    "correta": "A",
+    "justificativa": "O CPC permite que o juiz determine a prova do teor e da vigência do direito estrangeiro, assim como ocorre com direito municipal, estadual e costumeiro."
+  },
+  {
+    "id": 73,
+    "topico": "Aplicação do direito estrangeiro",
+    "dificuldade": "difícil",
+    "enunciado": "O parecer de dois advogados em exercício no país de origem, previsto no Código Bustamante, é tratado nas anotações como:",
+    "alternativas": {
+      "A": "Um meio possível de prova do direito estrangeiro, sem afastar a liberdade dos meios e a avaliação de persuasão pelo juiz.",
+      "B": "O único meio admitido para demonstrar direito estrangeiro perante juiz brasileiro.",
+      "C": "Requisito de validade da regra de conexão bilateral.",
+      "D": "Mecanismo de reconhecimento diplomático de Estado estrangeiro.",
+      "E": "Hipótese específica de ordem pública internacional positiva."
+    },
+    "correta": "A",
+    "justificativa": "O material menciona o parecer previsto no Código Bustamante, mas ressalta a liberdade probatória e a força persuasiva variável dos materiais."
+  },
+  {
+    "id": 74,
+    "topico": "Estados não reconhecidos e pluralismo jurídico",
+    "dificuldade": "médio",
+    "enunciado": "Na abordagem factual sobre Estados ou entidades não reconhecidas, o juiz tende a aplicar:",
+    "alternativas": {
+      "A": "A norma que efetivamente vigora e organiza a vida civil no território relevante.",
+      "B": "Apenas o direito do Estado reconhecido diplomaticamente pelo Brasil.",
+      "C": "A lei brasileira, por inexistir direito estrangeiro aplicável.",
+      "D": "A norma escolhida pelas partes, independentemente da regra de conexão.",
+      "E": "O direito internacional público como substituto do direito privado local."
+    },
+    "correta": "A",
+    "justificativa": "As anotações indicam que a orientação brasileira é factual: aplicar o direito que de fato organiza as relações privadas locais."
+  },
+  {
+    "id": 75,
+    "topico": "Estados não reconhecidos e pluralismo jurídico",
+    "dificuldade": "difícil",
+    "enunciado": "A aplicação de direito produzido por entidade não reconhecida diplomaticamente não implica reconhecimento político porque:",
+    "alternativas": {
+      "A": "Trata-se de técnica privada para solucionar litígios, voltada à realidade normativa efetivamente vivida pelas partes.",
+      "B": "O reconhecimento político decorre automaticamente de qualquer sentença civil que cite norma estrangeira.",
+      "C": "A aplicação de norma não reconhecida depende de autorização prévia do Executivo em cada processo.",
+      "D": "A doutrina da One Voice obriga o Judiciário brasileiro a decidir contra o direito efetivamente vigente.",
+      "E": "O DIPriv transforma entidades não reconhecidas em sujeitos plenos de direito internacional público."
+    },
+    "correta": "A",
+    "justificativa": "O material separa a solução técnica do litígio privado do ato político-diplomático de reconhecimento estatal."
+  },
+  {
+    "id": 76,
+    "topico": "Estados não reconhecidos e pluralismo jurídico",
+    "dificuldade": "difícil",
+    "enunciado": "A doutrina da One Voice é associada nas anotações à preocupação de:",
+    "alternativas": {
+      "A": "Evitar que o Judiciário adote posição que contrarie a política externa do Executivo.",
+      "B": "Impedir a aplicação de qualquer direito estrangeiro em litígios privados.",
+      "C": "Obrigar a aplicação da lei do domicílio em todos os temas de família.",
+      "D": "Permitir que as partes bilateralizem regras de direito público.",
+      "E": "Transformar normas religiosas em direito uniforme internacional."
+    },
+    "correta": "A",
+    "justificativa": "A abordagem normativa, ligada à One Voice, valoriza a coerência entre Judiciário e política externa oficial do Executivo."
+  },
+  {
+    "id": 77,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "médio",
+    "enunciado": "A ordem pública internacional funciona, nas anotações, como:",
+    "alternativas": {
+      "A": "Cláusula de reserva para barrar resultado estrangeiro concretamente incompatível com valores essencialíssimos do foro.",
+      "B": "Critério inicial de escolha da lei aplicável, anterior à regra de conexão.",
+      "C": "Sinônimo de toda norma cogente do direito interno brasileiro.",
+      "D": "Mecanismo de reenvio obrigatório para o direito brasileiro.",
+      "E": "Proibição de aplicar leis estrangeiras diferentes das brasileiras."
+    },
+    "correta": "A",
+    "justificativa": "A diferença entre leis é tolerada; a reserva de ordem pública atua quando o resultado concreto ofende valores essenciais do foro."
+  },
+  {
+    "id": 78,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "difícil",
+    "enunciado": "A diferença entre ordem pública interna e ordem pública internacional é melhor expressa pela seguinte formulação:",
+    "alternativas": {
+      "A": "A interna limita a autonomia privada nas relações domésticas; a internacional barra efeitos estrangeiros que atinjam princípios essenciais do foro.",
+      "B": "A interna só vale para processo civil; a internacional só vale para direito penal.",
+      "C": "A interna depende de tratados; a internacional decorre apenas de costumes.",
+      "D": "A interna é aplicada a estrangeiros; a internacional é aplicada apenas a brasileiros.",
+      "E": "A interna substitui regras de conexão; a internacional substitui regras de competência."
+    },
+    "correta": "A",
+    "justificativa": "As anotações distinguem normas cogentes domésticas de uma barreira externa contra resultados estrangeiros intoleráveis."
+  },
+  {
+    "id": 79,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "difícil",
+    "enunciado": "A exigência de violação in concreto, no art. 17 da LINDB conforme estudado, significa que:",
+    "alternativas": {
+      "A": "O afastamento não se baseia em reprovação abstrata da lei estrangeira, mas no efeito concreto produzido no caso.",
+      "B": "A lei estrangeira é afastada sempre que tiver redação diferente da lei brasileira.",
+      "C": "A ordem pública internacional só pode ser examinada antes da regra de conexão.",
+      "D": "A prova do direito estrangeiro é dispensada quando houver tradução juramentada.",
+      "E": "A decisão deve avaliar apenas a intenção subjetiva das partes."
+    },
+    "correta": "A",
+    "justificativa": "O controle é concreto: não basta discordar abstratamente do ordenamento estrangeiro; é preciso resultado manifestamente incompatível com valor essencial."
+  },
+  {
+    "id": 80,
+    "topico": "Ordem pública internacional",
+    "dificuldade": "médio",
+    "enunciado": "O exemplo do divórcio no Brasil serve para demonstrar qual característica da ordem pública internacional?",
+    "alternativas": {
+      "A": "Relatividade temporal, pois aquilo que choca a ordem pública pode mudar conforme o momento histórico do foro.",
+      "B": "Relatividade processual, pois a ordem pública se limita à competência do tribunal.",
+      "C": "Unilateralidade, pois a ordem pública apenas define quando a lei brasileira se aplica.",
+      "D": "Reenvio, pois o direito estrangeiro devolve a matéria ao foro brasileiro.",
+      "E": "Conexão dependente, pois o divórcio é sempre questão prévia."
+    },
+    "correta": "A",
+    "justificativa": "A aceitação histórica do divórcio mostra que o conteúdo da ordem pública internacional varia no tempo."
+  }
+]
